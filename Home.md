@@ -8,7 +8,9 @@ I have followed the post from [@johannesbader](http://www.johannesbader.ch/2014/
 
 There are many forks of the `python-ant` project out there, and after some investigation it seems that the fork by [SamyCookie](https://github.com/SamyCookie/python-ant) is the most active.
 
-On my fork I am doing the necessary modifications to make this work for my hardware configuration.
+However, @SamyCookie has implemented a number of modifications over the original implementation, making all samples fail to work.
+
+On my fork I am currently working on studying @SamyCookie's code to modify all samples accordingly.
 
 ## The Hardware
 
@@ -92,12 +94,12 @@ $ git clone git@github.com:edabe/python-ant.git
    $ sudo apt-get install python-setuptools -y
    ```
 
-1. Make sure the `develop` branch is active
+1. Make sure the `dev` branch is active
 
    ```sh
    $ cd python-ant
    $ git branch
-       * develop
+       * dev
    ```
 
 1. Install `python-ant`
